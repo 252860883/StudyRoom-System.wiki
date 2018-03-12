@@ -1,1 +1,1 @@
-Welcome to the StudyRoom-System wiki!
+这是我的毕设项目 【自习帮】的相关文档说明，如需了解更多请戳目录 ：）
